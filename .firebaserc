@@ -1,5 +1,8 @@
 {
   "projects": {
-    "default": "financeiroroyalcup"
-  }
+    "default": "financeiroroyalcup",
+    "build": "devfreela-finances"
+  },
+  "targets": {},
+  "etags": {}
 }
